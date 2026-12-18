@@ -1,0 +1,83 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhilash Gaming</title>
+
+    <!-- Alag CSS file ko yahan joda hai -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>ABHILASH GAMING</h1>
+        <p>WELCOME TO THE GAMING WORLD</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#games">Games</a>
+        <a href="#contact">Contact</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <section class="hero">
+        <h2>LEVEL UP YOUR GAME</h2>
+        <p>Discover the world of ultimate gaming.</p>
+        <button onclick="alert('Welcome Gamer!')">
+            EXPLORE NOW
+        </button>
+    </section>
+
+    <section class="games" id="games">
+        <h2>POPULAR GAMES</h2>
+
+        <div class="card">
+            <div class="img-box">
+                <img src="images/freefire.jpg" alt="Free Fire">
+            </div>
+            <h3>FREE FIRE</h3>
+            <p>Fast-paced Battle Royale survival game.</p>
+            <button class="card-btn">View Game</button>
+        </div>
+
+        <div class="card">
+            <div class="img-box">
+                <img src="images/gtav.jpg" alt="GTA V">
+            </div>
+            <h3>GTA V</h3>
+            <p>Open-world action and adventure in Los Santos.</p>
+            <button class="card-btn">View Game</button>
+        </div>
+
+        <div class="card">
+            <div class="img-box">
+                <img src="images/minecraft.jpg" alt="Minecraft">
+            </div>
+            <h3>MINECRAFT</h3>
+            <p>Build, explore and survive in a blocky world.</p>
+            <button class="card-btn">View Game</button>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>CONTACT US</h2>
+        <p>Have a game suggestion or want to work with us? Send a message!</p>
+
+        <form onsubmit="alert('Thank you! Your message has been sent.'); return false;">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="4" placeholder="Your Message" required></textarea>
+            <button type="submit">SEND MESSAGE</button>
+        </form>
+    </section>
+
+    <footer id="about">
+        <p>© 2026 ABHILASH GAMING</p>
+        <p>Created by Abhilash</p>
+    </footer>
+
+</body>
+</html>
